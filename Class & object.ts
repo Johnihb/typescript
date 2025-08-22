@@ -13,12 +13,12 @@ let d2 =new Device()
 
 default method
 class bottle{
-  public name : String;
+  public name : string;
   public price : number;
   public color : string;
 
   constructor(
-     name :String , 
+     name :string , 
      price:number = 0 , 
      color:string = "transprarent"
   ){ 
@@ -32,10 +32,10 @@ class bottle{
 
 
 
-// ************************ shorthand method ****************
+// ************************ shorthand method(parameterized property) ****************
 class bottle{
   constructor(
-    public name :String , 
+    public name :string , 
     public price:number = 0 , 
     public color:string = "transprarent"
   ){ // public create a local variable with in that class the default value of price is 0
