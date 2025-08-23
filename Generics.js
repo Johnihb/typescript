@@ -44,6 +44,9 @@ function fn2(arg1, arg2) {
     /* both will not work
     return "hry"
     return 123
+    
+    return "hey" as T
+    return <T>"hey"
     */
 }
 fn2('Hello', 'World');

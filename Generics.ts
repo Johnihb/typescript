@@ -63,6 +63,9 @@ function fn2<T>(arg1:T , arg2:T) :T {
   /* both will not work
   return "hry"
   return 123
+  
+  return "hey" as T
+  return <T>"hey"
   */
   }
 
