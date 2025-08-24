@@ -1,3 +1,5 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
 /* ******** Generics Function ****** */
 function logger(arg) {
     console.log(arg);
@@ -21,21 +23,21 @@ fn({
     value: 'Human'
 });
 /*  ***** Generic Class **** */
-var BootleMaker = /** @class */ (function () {
-    function BootleMaker(content) {
+class BootleMaker {
+    content;
+    constructor(content) {
         this.content = content;
     }
     /**
      * Returns the content of the bottle. The type of the returned value is the same
      * as the type of the content passed to the constructor.
      */
-    BootleMaker.prototype.createBottle = function () {
+    createBottle() {
         return this.content;
-    };
-    return BootleMaker;
-}());
-var bottleMaker = new BootleMaker('Water');
-var bottleQuantity = new BootleMaker(5);
+    }
+}
+const bottleMaker = new BootleMaker('Water');
+const bottleQuantity = new BootleMaker(5);
 console.log(bottleMaker.createBottle());
 console.log(bottleQuantity.createBottle());
 /* ***drawbacks */
@@ -51,3 +53,4 @@ function fn2(arg1, arg2) {
 }
 fn2('Hello', 'World');
 fn2(1, 2);
+//# sourceMappingURL=Generics.js.map

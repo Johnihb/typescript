@@ -1,4 +1,6 @@
+"use strict";
 // types guards -> type narrowing (you are not clear and use typeof guards or type of instance guards)
+Object.defineProperty(exports, "__esModule", { value: true });
 function abcd(arg) {
     if (typeof arg === "string") {
         // Handle string case and shows string related operations
@@ -11,24 +13,18 @@ function abcd(arg) {
 }
 abcd(12);
 abcd("hello");
-var hello = /** @class */ (function () {
-    function hello() {
-    }
-    hello.prototype.greet = function () {
+class hello {
+    greet() {
         console.log("Hello!");
-    };
-    return hello;
-}());
-var bye = /** @class */ (function () {
-    function bye() {
     }
-    bye.prototype.greet = function () {
+}
+class bye {
+    greet() {
         console.log("Goodbye!");
-    };
-    return bye;
-}());
-var newbye = new bye();
-var newhello = new hello();
+    }
+}
+const newbye = new bye();
+const newhello = new hello();
 function greetAll(greeters) {
     if (greeters instanceof bye) {
         console.log("from bye");
@@ -41,3 +37,4 @@ function greetAll(greeters) {
 }
 greetAll([newbye]);
 greetAll([newhello]);
+//# sourceMappingURL=Type%20Guards.js.map

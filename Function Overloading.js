@@ -1,4 +1,6 @@
+"use strict";
 // same name but performs differently based on parameter types
+Object.defineProperty(exports, "__esModule", { value: true });
 function add(a, b, c) {
     return !c ? a + b : a + b + c;
 }
@@ -15,3 +17,4 @@ function display(param, b) {
 // usage
 display("Amrit"); // string version: Amrit
 display(1); // number version: 1
+//# sourceMappingURL=Function%20Overloading.js.map
