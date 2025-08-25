@@ -1,0 +1,14 @@
+# Compiled output
+*.js
+*.js.map
+*.d.ts
+
+# Node modules
+node_modules/
+
+# IDE specific files
+.vscode/
+.idea/
+
+# Environment variables
+.env
