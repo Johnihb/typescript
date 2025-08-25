@@ -5,7 +5,7 @@ interface User{
   name : string,
   email : string ,
   password : string,
-  gender ?: string//optional
+  gender ?: string | undefined //optional
 }
 
 
@@ -59,8 +59,21 @@ function fn2(obj: Abcd) {//Abcd inherits both prop1 and prop2
 }
 
 
+/* ****** Implementing interfaces in classes */
+
+class UserClass implements User {
 
 
+  constructor(public name: string, public  email: string, public password: string,  public  gender?: string) {
+    this.name = name;
+    this.email = email;
+    this.password = password;
+    this.gender = gender;
+  }
+}
+
+let userInstance = new UserClass("John Doe", "john.doe@example.com", "securepassword");
+console.log(userInstance.gender);
 
 /* Type Aliases */
 type Value = string | number | boolean

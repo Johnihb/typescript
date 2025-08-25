@@ -1,11 +1,9 @@
-"use strict";
 // Interfaces And Type Aliases
 //Interface : A structure that defines the shape of an object
-Object.defineProperty(exports, "__esModule", { value: true });
 function createUser(obj) {
     // Function implementation
 }
-let user = {
+var user = {
     name: "John Doe",
     email: "john.doe@example.com",
     password: "securepassword",
@@ -21,13 +19,29 @@ function fn1(obj) {
 function fn2(obj) {
     // Function implementation
 }
-let a;
+/* ****** Implementing interfaces in classes */
+var UserClass = /** @class */ (function () {
+    function UserClass(name, email, password, gender) {
+        this.name = name;
+        this.email = email;
+        this.password = password;
+        this.gender = gender;
+        this.name = name;
+        this.email = email;
+        this.password = password;
+        this.gender = gender;
+    }
+    return UserClass;
+}());
+var userInstance = new UserClass("John Doe", "john.doe@example.com", "securepassword");
+console.log(userInstance.gender);
+var a;
 function fn3(args) {
     // Function implementation
 }
 // fn3(null)//error
 /* Union Types */
-let union; // union -> |
+var union; // union -> |
 function germanShephard(args) {
 }
 // key difference between interfaces and type aliases
@@ -35,4 +49,3 @@ function germanShephard(args) {
 type ew = string
 type ew = boolean
 */ 
-//# sourceMappingURL=Interfaces%20&%20Type%20Aliases.js.map
